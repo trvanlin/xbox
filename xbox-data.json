@@ -12,8 +12,8 @@
    "xbl_pct": 68,
    "xbl_earned": 45,
    "ta_total": 55,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_earned": 45,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": null,
    "now_playing": true
@@ -41,8 +41,8 @@
    "xbl_pct": 98,
    "xbl_earned": 36,
    "ta_total": 37,
-   "ta_earned": 32,
-   "ta_synced": "2026-10-11",
+   "ta_earned": 36,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2025
   },
@@ -55,8 +55,8 @@
    "xbl_pct": 100,
    "xbl_earned": 48,
    "ta_total": 48,
-   "ta_earned": 21,
-   "ta_synced": "2026-10-11",
+   "ta_earned": 48,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2013
   },
@@ -69,8 +69,8 @@
    "xbl_pct": 56,
    "xbl_earned": 50,
    "ta_total": 57,
-   "ta_earned": 49,
-   "ta_synced": "2026-10-11",
+   "ta_earned": 50,
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2024
   },
@@ -84,7 +84,7 @@
    "xbl_earned": 15,
    "ta_total": 107,
    "ta_earned": 15,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2020
   },
@@ -97,8 +97,8 @@
    "xbl_pct": 24,
    "xbl_earned": 17,
    "ta_total": 38,
-   "ta_earned": 13,
-   "ta_synced": "2026-10-11",
+   "ta_earned": 17,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2024
   },
@@ -111,8 +111,8 @@
    "xbl_pct": 100,
    "xbl_earned": 59,
    "ta_total": 59,
-   "ta_earned": 15,
-   "ta_synced": "2026-10-11",
+   "ta_earned": 59,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2015
   },
@@ -126,7 +126,7 @@
    "xbl_earned": 40,
    "ta_total": 45,
    "ta_earned": 40,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2024
   },
@@ -140,7 +140,7 @@
    "xbl_earned": 40,
    "ta_total": 55,
    "ta_earned": 40,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2025
   },
@@ -154,7 +154,7 @@
    "xbl_earned": 46,
    "ta_total": 49,
    "ta_earned": 46,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2024
   },
@@ -168,7 +168,7 @@
    "xbl_earned": 13,
    "ta_total": 45,
    "ta_earned": 13,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2023
   },
@@ -182,7 +182,7 @@
    "xbl_earned": 44,
    "ta_total": 49,
    "ta_earned": 44,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2024
   },
@@ -196,7 +196,7 @@
    "xbl_earned": 3,
    "ta_total": 53,
    "ta_earned": 3,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -210,7 +210,7 @@
    "xbl_earned": 46,
    "ta_total": 61,
    "ta_earned": 46,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2023
   },
@@ -224,7 +224,7 @@
    "xbl_earned": 51,
    "ta_total": 58,
    "ta_earned": 51,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2020
   },
@@ -238,7 +238,7 @@
    "xbl_earned": 49,
    "ta_total": 49,
    "ta_earned": 49,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2012
   },
@@ -252,7 +252,7 @@
    "xbl_earned": 41,
    "ta_total": 61,
    "ta_earned": 41,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2021
   },
@@ -266,7 +266,7 @@
    "xbl_earned": 3,
    "ta_total": 12,
    "ta_earned": 3,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -280,7 +280,7 @@
    "xbl_earned": 3,
    "ta_total": 57,
    "ta_earned": 3,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2023
   },
@@ -292,9 +292,9 @@
    "gs_total": 1550,
    "xbl_pct": 56,
    "xbl_earned": 43,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 56,
+   "ta_earned": 43,
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2008
   },
@@ -308,7 +308,7 @@
    "xbl_earned": 31,
    "ta_total": 44,
    "ta_earned": 31,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -322,7 +322,7 @@
    "xbl_earned": 20,
    "ta_total": 32,
    "ta_earned": 20,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2018
   },
@@ -336,7 +336,7 @@
    "xbl_earned": 50,
    "ta_total": 50,
    "ta_earned": 50,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2023
   },
@@ -350,7 +350,7 @@
    "xbl_earned": 10,
    "ta_total": 67,
    "ta_earned": 10,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2020
   },
@@ -364,7 +364,7 @@
    "xbl_earned": 3,
    "ta_total": 98,
    "ta_earned": 3,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -378,7 +378,7 @@
    "xbl_earned": 2,
    "ta_total": 78,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2022
   },
@@ -392,7 +392,7 @@
    "xbl_earned": 1,
    "ta_total": 55,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2023
   },
@@ -406,7 +406,7 @@
    "xbl_earned": 4,
    "ta_total": 49,
    "ta_earned": 4,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2016
   },
@@ -420,7 +420,7 @@
    "xbl_earned": 8,
    "ta_total": 55,
    "ta_earned": 8,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2023
   },
@@ -434,7 +434,7 @@
    "xbl_earned": 86,
    "ta_total": 87,
    "ta_earned": 86,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2018
   },
@@ -448,7 +448,7 @@
    "xbl_earned": 2,
    "ta_total": 45,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2022
   },
@@ -462,7 +462,7 @@
    "xbl_earned": 1,
    "ta_total": 41,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2022
   },
@@ -476,7 +476,7 @@
    "xbl_earned": 1,
    "ta_total": 23,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2020
   },
@@ -490,7 +490,7 @@
    "xbl_earned": 44,
    "ta_total": 44,
    "ta_earned": 44,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2020
   },
@@ -504,7 +504,7 @@
    "xbl_earned": 7,
    "ta_total": 26,
    "ta_earned": 7,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2019
   },
@@ -518,7 +518,7 @@
    "xbl_earned": 18,
    "ta_total": 44,
    "ta_earned": 18,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2021
   },
@@ -532,7 +532,7 @@
    "xbl_earned": 5,
    "ta_total": 20,
    "ta_earned": 5,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2022
   },
@@ -546,7 +546,7 @@
    "xbl_earned": 1,
    "ta_total": 60,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2018
   },
@@ -560,7 +560,7 @@
    "xbl_earned": 1,
    "ta_total": 23,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2022
   },
@@ -574,7 +574,7 @@
    "xbl_earned": 1,
    "ta_total": 50,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2018
   },
@@ -588,7 +588,7 @@
    "xbl_earned": 24,
    "ta_total": 44,
    "ta_earned": 24,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2020
   },
@@ -602,7 +602,7 @@
    "xbl_earned": 3,
    "ta_total": 24,
    "ta_earned": 3,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -616,7 +616,7 @@
    "xbl_earned": 78,
    "ta_total": 83,
    "ta_earned": 78,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -630,7 +630,7 @@
    "xbl_earned": 9,
    "ta_total": 119,
    "ta_earned": 9,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2021
   },
@@ -644,7 +644,7 @@
    "xbl_earned": 6,
    "ta_total": 20,
    "ta_earned": 6,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -658,7 +658,7 @@
    "xbl_earned": 1,
    "ta_total": 44,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2017
   },
@@ -672,7 +672,7 @@
    "xbl_earned": 2,
    "ta_total": 28,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -686,7 +686,7 @@
    "xbl_earned": 10,
    "ta_total": 10,
    "ta_earned": 10,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -700,7 +700,7 @@
    "xbl_earned": 49,
    "ta_total": 50,
    "ta_earned": 49,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2013
   },
@@ -714,7 +714,7 @@
    "xbl_earned": 11,
    "ta_total": 34,
    "ta_earned": 11,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -728,7 +728,7 @@
    "xbl_earned": 10,
    "ta_total": 26,
    "ta_earned": 10,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -742,7 +742,7 @@
    "xbl_earned": 2,
    "ta_total": 46,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -756,7 +756,7 @@
    "xbl_earned": 1,
    "ta_total": 43,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -770,7 +770,7 @@
    "xbl_earned": 67,
    "ta_total": 67,
    "ta_earned": 67,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2017
   },
@@ -784,7 +784,7 @@
    "xbl_earned": 23,
    "ta_total": 42,
    "ta_earned": 23,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -798,7 +798,7 @@
    "xbl_earned": 7,
    "ta_total": 46,
    "ta_earned": 7,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2020
   },
@@ -812,7 +812,7 @@
    "xbl_earned": 51,
    "ta_total": 51,
    "ta_earned": 51,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2018
   },
@@ -826,7 +826,7 @@
    "xbl_earned": 2,
    "ta_total": 11,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2019
   },
@@ -840,7 +840,7 @@
    "xbl_earned": 41,
    "ta_total": 113,
    "ta_earned": 41,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2018
   },
@@ -854,7 +854,7 @@
    "xbl_earned": 1,
    "ta_total": 42,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2015
   },
@@ -868,7 +868,7 @@
    "xbl_earned": 51,
    "ta_total": 69,
    "ta_earned": 51,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2015
   },
@@ -882,7 +882,7 @@
    "xbl_earned": 1,
    "ta_total": 28,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2020
   },
@@ -896,7 +896,7 @@
    "xbl_earned": 12,
    "ta_total": 39,
    "ta_earned": 12,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2021
   },
@@ -910,7 +910,7 @@
    "xbl_earned": 40,
    "ta_total": 62,
    "ta_earned": 40,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2017
   },
@@ -924,7 +924,7 @@
    "xbl_earned": 2,
    "ta_total": 42,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2020
   },
@@ -938,7 +938,7 @@
    "xbl_earned": 18,
    "ta_total": 38,
    "ta_earned": 18,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2020
   },
@@ -952,7 +952,7 @@
    "xbl_earned": 1,
    "ta_total": 47,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2020
   },
@@ -966,7 +966,7 @@
    "xbl_earned": 4,
    "ta_total": 41,
    "ta_earned": 4,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2015
   },
@@ -980,7 +980,7 @@
    "xbl_earned": 14,
    "ta_total": 36,
    "ta_earned": 14,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2015
   },
@@ -994,7 +994,7 @@
    "xbl_earned": 15,
    "ta_total": 15,
    "ta_earned": 15,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1008,7 +1008,7 @@
    "xbl_earned": 2,
    "ta_total": 48,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2017
   },
@@ -1022,7 +1022,7 @@
    "xbl_earned": 47,
    "ta_total": 50,
    "ta_earned": 47,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1036,7 +1036,7 @@
    "xbl_earned": 6,
    "ta_total": 47,
    "ta_earned": 6,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1050,7 +1050,7 @@
    "xbl_earned": 52,
    "ta_total": 60,
    "ta_earned": 52,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2018
   },
@@ -1064,7 +1064,7 @@
    "xbl_earned": 59,
    "ta_total": 65,
    "ta_earned": 59,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2015
   },
@@ -1078,7 +1078,7 @@
    "xbl_earned": 2,
    "ta_total": 50,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2017
   },
@@ -1092,7 +1092,7 @@
    "xbl_earned": 2,
    "ta_total": 37,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1106,7 +1106,7 @@
    "xbl_earned": 8,
    "ta_total": 44,
    "ta_earned": 8,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2019
   },
@@ -1120,7 +1120,7 @@
    "xbl_earned": 25,
    "ta_total": 48,
    "ta_earned": 25,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2019
   },
@@ -1134,7 +1134,7 @@
    "xbl_earned": 26,
    "ta_total": 51,
    "ta_earned": 26,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2018
   },
@@ -1148,7 +1148,7 @@
    "xbl_earned": 4,
    "ta_total": 41,
    "ta_earned": 4,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2013
   },
@@ -1162,7 +1162,7 @@
    "xbl_earned": 4,
    "ta_total": 47,
    "ta_earned": 4,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2015
   },
@@ -1190,7 +1190,7 @@
    "xbl_earned": 93,
    "ta_total": 125,
    "ta_earned": 78,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -1204,7 +1204,7 @@
    "xbl_earned": 8,
    "ta_total": 20,
    "ta_earned": 8,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -1218,7 +1218,7 @@
    "xbl_earned": 8,
    "ta_total": 49,
    "ta_earned": 8,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -1232,7 +1232,7 @@
    "xbl_earned": 25,
    "ta_total": 78,
    "ta_earned": 25,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2013
   },
@@ -1246,7 +1246,7 @@
    "xbl_earned": 1,
    "ta_total": 42,
    "ta_earned": 1,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2013
   },
@@ -1260,7 +1260,7 @@
    "xbl_earned": 16,
    "ta_total": 42,
    "ta_earned": 16,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -1274,7 +1274,7 @@
    "xbl_earned": 6,
    "ta_total": 17,
    "ta_earned": 6,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -1288,7 +1288,7 @@
    "xbl_earned": 54,
    "ta_total": 60,
    "ta_earned": 54,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2013
   },
@@ -1302,7 +1302,7 @@
    "xbl_earned": 16,
    "ta_total": 50,
    "ta_earned": 16,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2015
   },
@@ -1316,7 +1316,7 @@
    "xbl_earned": 49,
    "ta_total": 56,
    "ta_earned": 49,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2015
   },
@@ -1330,7 +1330,7 @@
    "xbl_earned": 2,
    "ta_total": 10,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2016
   },
@@ -1344,7 +1344,7 @@
    "xbl_earned": 6,
    "ta_total": 20,
    "ta_earned": 6,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1358,7 +1358,7 @@
    "xbl_earned": 26,
    "ta_total": 50,
    "ta_earned": 26,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2013
   },
@@ -1372,7 +1372,7 @@
    "xbl_earned": 4,
    "ta_total": 43,
    "ta_earned": 4,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2015
   },
@@ -1386,7 +1386,7 @@
    "xbl_earned": 3,
    "ta_total": 50,
    "ta_earned": 3,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1400,7 +1400,7 @@
    "xbl_earned": 32,
    "ta_total": 57,
    "ta_earned": 32,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2014
   },
@@ -1414,7 +1414,7 @@
    "xbl_earned": 40,
    "ta_total": 50,
    "ta_earned": 40,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": true,
    "year": 2013
   },
@@ -1428,7 +1428,7 @@
    "xbl_earned": 19,
    "ta_total": 50,
    "ta_earned": 19,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1442,7 +1442,7 @@
    "xbl_earned": 5,
    "ta_total": 42,
    "ta_earned": 5,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2013
   },
@@ -1456,7 +1456,7 @@
    "xbl_earned": 7,
    "ta_total": 47,
    "ta_earned": 7,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1470,7 +1470,7 @@
    "xbl_earned": 6,
    "ta_total": 50,
    "ta_earned": 6,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1484,7 +1484,7 @@
    "xbl_earned": 2,
    "ta_total": 45,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1498,7 +1498,7 @@
    "xbl_earned": 2,
    "ta_total": 15,
    "ta_earned": 2,
-   "ta_synced": "2026-10-11",
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2014
   },
@@ -1510,9 +1510,9 @@
    "gs_total": 1000,
    "xbl_pct": 10,
    "xbl_earned": 13,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 59,
+   "ta_earned": 13,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2007
   },
@@ -1524,9 +1524,9 @@
    "gs_total": 1550,
    "xbl_pct": 1,
    "xbl_earned": 3,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 3,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2011
   },
@@ -1538,9 +1538,9 @@
    "gs_total": 1700,
    "xbl_pct": 4,
    "xbl_earned": 7,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 7,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2010
   },
@@ -1552,9 +1552,9 @@
    "gs_total": 1050,
    "xbl_pct": 4,
    "xbl_earned": 5,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 48,
+   "ta_earned": 5,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2012
   },
@@ -1566,9 +1566,9 @@
    "gs_total": 1000,
    "xbl_pct": 1,
    "xbl_earned": 1,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 32,
+   "ta_earned": 1,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2010
   },
@@ -1580,9 +1580,9 @@
    "gs_total": 1000,
    "xbl_pct": 79,
    "xbl_earned": 45,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 45,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2008
   },
@@ -1594,9 +1594,9 @@
    "gs_total": 1500,
    "xbl_pct": 4,
    "xbl_earned": 7,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 7,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2011
   },
@@ -1608,9 +1608,9 @@
    "gs_total": 1000,
    "xbl_pct": 16,
    "xbl_earned": 8,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 8,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2007
   },
@@ -1622,9 +1622,9 @@
    "gs_total": 1250,
    "xbl_pct": 59,
    "xbl_earned": 38,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 38,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2008
   },
@@ -1636,9 +1636,9 @@
    "gs_total": 1000,
    "xbl_pct": 74,
    "xbl_earned": 32,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 42,
+   "ta_earned": 32,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2007
   },
@@ -1650,9 +1650,9 @@
    "gs_total": 500,
    "xbl_pct": 2,
    "xbl_earned": 2,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 20,
+   "ta_earned": 2,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2011
   },
@@ -1664,9 +1664,9 @@
    "gs_total": 1500,
    "xbl_pct": 10,
    "xbl_earned": 9,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 9,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2009
   },
@@ -1678,9 +1678,9 @@
    "gs_total": 1250,
    "xbl_pct": 3,
    "xbl_earned": 4,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 46,
+   "ta_earned": 4,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2006
   },
@@ -1692,9 +1692,9 @@
    "gs_total": 1000,
    "xbl_pct": 21,
    "xbl_earned": 16,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 47,
+   "ta_earned": 16,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2009
   },
@@ -1706,9 +1706,9 @@
    "gs_total": 1000,
    "xbl_pct": 90,
    "xbl_earned": 34,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 37,
+   "ta_earned": 34,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2007
   },
@@ -1720,9 +1720,9 @@
    "gs_total": 1000,
    "xbl_pct": 8,
    "xbl_earned": 5,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 44,
+   "ta_earned": 5,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2007
   },
@@ -1734,9 +1734,9 @@
    "gs_total": 1000,
    "xbl_pct": 27,
    "xbl_earned": 17,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 17,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2009
   },
@@ -1748,9 +1748,9 @@
    "gs_total": 1000,
    "xbl_pct": 25,
    "xbl_earned": 14,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 48,
+   "ta_earned": 14,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2007
   },
@@ -1762,9 +1762,9 @@
    "gs_total": 1500,
    "xbl_pct": 14,
    "xbl_earned": 14,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 46,
+   "ta_earned": 14,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2008
   },
@@ -1776,9 +1776,9 @@
    "gs_total": 1000,
    "xbl_pct": 16,
    "xbl_earned": 14,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 44,
+   "ta_earned": 14,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2007
   },
@@ -1790,9 +1790,9 @@
    "gs_total": 1000,
    "xbl_pct": 17,
    "xbl_earned": 13,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 13,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2006
   },
@@ -1804,9 +1804,9 @@
    "gs_total": 1700,
    "xbl_pct": 8,
    "xbl_earned": 13,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 49,
+   "ta_earned": 13,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2010
   },
@@ -1818,9 +1818,9 @@
    "gs_total": 1500,
    "xbl_pct": 33,
    "xbl_earned": 30,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 30,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2008
   },
@@ -1832,9 +1832,9 @@
    "gs_total": 1750,
    "xbl_pct": 31,
    "xbl_earned": 23,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 72,
+   "ta_earned": 23,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2007
   },
@@ -1846,12 +1846,12 @@
    "gs_total": 1000,
    "xbl_pct": 25,
    "xbl_earned": 17,
-   "ta_total": 0,
-   "ta_earned": 0,
-   "ta_synced": null,
+   "ta_total": 50,
+   "ta_earned": 17,
+   "ta_synced": "2026-12-29",
    "game_pass": false,
    "year": 2009
   }
  ],
- "generated": "10:31 PM, Dec 28"
+ "generated": "10:35 PM, Dec 28"
 }
