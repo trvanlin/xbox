@@ -79,7 +79,9 @@ def format_last_played(iso):
 def main():
     key = os.environ.get('XBL_API_KEY', '').strip()
     if not key:
-        sys.exit('XBL_API_KEY is not set')
+        # Not set up yet: skip quietly instead of failing (and emailing) every hour.
+        print('[xbox] XBL_API_KEY is not set; skipping')
+        return
 
     try:
         profile_raw = xbl_get('account', key)
