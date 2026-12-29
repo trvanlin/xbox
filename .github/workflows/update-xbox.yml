@@ -1,0 +1,36 @@
+name: Update Xbox data
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # hourly, same as the home dashboard
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-xbox
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch from xbl.io
+        env:
+          XBL_API_KEY: ${{ secrets.XBL_API_KEY }}
+        run: python3 scripts/update_xbox.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- xbox-data.json; then
+            echo "No change"; exit 0
+          fi
+          git config user.name  "xbox-updater"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add xbox-data.json
+          git commit -m "Update Xbox data"
+          git push

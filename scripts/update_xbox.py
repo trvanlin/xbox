@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""
+Refresh xbox-data.json from OpenXBL (xbl.io).
+
+Ported from read_xbox.py on the home dashboard. Differences:
+  - The API key comes from the XBL_API_KEY environment variable (a GitHub
+    repository secret), never from this file, because the repo is public.
+  - It writes xbox-data.json instead of patching dashboard.html.
+  - TrueAchievements counts come from ta-data.json (written by import_ta.py).
+  - Release years come from years.json (edit it by hand, like YEAR_MAP).
+  - If nothing changed except the timestamp, it leaves the file alone so the
+    repo doesn't get a commit every hour.
+
+Two API calls per run (account + player/titleHistory), same as before.
+"""
+import json, os, sys, urllib.request
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+ROOT     = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT      = os.path.join(ROOT, 'xbox-data.json')
+TA_FILE  = os.path.join(ROOT, 'ta-data.json')
+YEARS    = os.path.join(ROOT, 'years.json')
+LA       = ZoneInfo('America/Los_Angeles')
+
+# Never show these
+HIDDEN_GAMES = {
+    'Fortnite', 'High On Life', 'Fall Guys',
+    # Media / app titles with Xbox achievements but no actual games
+    'Amazon Video', 'VUDU Movies & TV', 'Netflix', 'YouTube',
+    'NFL on Xbox One', 'Movies & TV', 'ESPN', 'Hulu',
+    'Groove Music', 'TrueAchievements',
+}
+MIN_ACHIEVEMENTS = 1  # skip titles with zero progress (pre-loaded but never launched)
+
+# Correct xbl.io abbreviated names. Keep in sync with TA_TO_DASH in import_ta.py.
+NAME_MAP = {
+    'Scene It?®':     'Scene It? Bright Lights! Big Screen!',
+    'Scene It? BOS!': 'Scene It? Box Office Smash!',
+    'Scene It? LCA':  'Scene It? Lights, Camera, Action',
+}
+
+def load_json(path, default):
+    try:
+        with open(path, encoding='utf-8') as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+def xbl_get(path, key):
+    req = urllib.request.Request(f'https://xbl.io/api/v2/{path}', headers={
+        'X-Authorization': key,
+        'Accept-Language': 'en-US',
+        'User-Agent':      'xbox-page/1.0',
+    })
+    with urllib.request.urlopen(req, timeout=20) as r:
+        data = json.loads(r.read())
+    if isinstance(data, dict) and data.get('code') == 429:
+        raise RuntimeError('rate limited by xbl.io')
+    return data
+
+def https(url):
+    return 'https://' + url[7:] if url and url.startswith('http://') else (url or '')
+
+def format_last_played(iso):
+    if not iso:
+        return ''
+    try:
+        dt    = datetime.fromisoformat(iso.replace('Z', '+00:00')).astimezone(LA)
+        delta = datetime.now(LA) - dt
+        if   delta.days == 0: return 'Today'
+        elif delta.days == 1: return 'Yesterday'
+        elif delta.days <  7: return f'{delta.days}d ago'
+        elif delta.days < 30: return f'{delta.days // 7}w ago'
+        else:                 return f'{delta.days // 30}mo ago'
+    except ValueError:
+        return ''
+
+def main():
+    key = os.environ.get('XBL_API_KEY', '').strip()
+    if not key:
+        sys.exit('XBL_API_KEY is not set')
+
+    try:
+        profile_raw = xbl_get('account', key)
+        titles_raw  = xbl_get('player/titleHistory', key)
+    except Exception as e:
+        sys.exit(f'[xbox] fetch error: {e}')
+
+    ta    = load_json(TA_FILE, {})
+    years = load_json(YEARS, {})
+    old   = load_json(OUT, {})
+
+    users    = profile_raw.get('content', {}).get('profileUsers', [{}])
+    settings = {s['id']: s['value'] for s in users[0].get('settings', [])} if users else {}
+
+    games = []
+    for t in titles_raw.get('content', {}).get('titles', []):
+        if t.get('type') != 'Game':
+            continue
+        if not (t.get('titleHistory') or {}).get('visible', True):
+            continue
+        name = NAME_MAP.get(t.get('name', ''), t.get('name', ''))
+        if name in HIDDEN_GAMES:
+            continue
+        ach = t.get('achievement') or {}
+        if ach.get('currentAchievements', 0) < MIN_ACHIEVEMENTS:
+            continue
+        gp   = t.get('gamePass') or {}
+        tad  = ta.get(name) or ta.get(name.replace('\u2019', "'")) or {}
+        games.append({
+            'name':        name,
+            'image':       https(t.get('displayImage', '')),
+            'last_played': format_last_played((t.get('titleHistory') or {}).get('lastTimePlayed')),
+            'gs_earned':   ach.get('currentGamerscore', 0),
+            'gs_total':    ach.get('totalGamerscore', 0),
+            'xbl_pct':     ach.get('progressPercentage', 0),
+            'xbl_earned':  ach.get('currentAchievements', 0),
+            'ta_total':    tad.get('ta_total', 0),
+            'ta_earned':   tad.get('ta_earned', 0),
+            'ta_synced':   tad.get('ta_synced'),
+            'game_pass':   gp.get('isGamePass', False),
+            'year':        years.get(name),
+        })
+    if games:
+        games[0]['now_playing'] = True   # xbl.io lists the most recent game first
+
+    data = {
+        'gamertag':   settings.get('ModernGamertag') or settings.get('Gamertag', 'XBOX'),
+        'gamerscore': int(settings.get('Gamerscore', 0) or 0),
+        'avatar':     https(settings.get('GameDisplayPicRaw', '')),
+        'games':      games,
+        'generated':  datetime.now(LA).strftime('%-I:%M %p, %b %-d'),
+    }
+    if not games:
+        sys.exit('[xbox] no games returned; keeping the old file')
+
+    same = {k: v for k, v in old.items() if k != 'generated'} == \
+           {k: v for k, v in data.items() if k != 'generated'}
+    if same:
+        print('[xbox] no change')
+        return
+    with open(OUT, 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    print(f"[xbox] {data['gamertag']} · {data['gamerscore']:,} GS · {len(games)} games")
+
+if __name__ == '__main__':
+    main()
