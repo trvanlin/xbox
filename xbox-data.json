@@ -11,7 +11,7 @@
    "gs_total": 1000,
    "xbl_pct": 68,
    "xbl_earned": 45,
-   "ta_total": 0,
+   "ta_total": 55,
    "ta_earned": 0,
    "ta_synced": null,
    "game_pass": false,
@@ -1853,5 +1853,5 @@
    "year": 2009
   }
  ],
- "generated": "10:27 PM, Dec 28"
+ "generated": "10:31 PM, Dec 28"
 }
