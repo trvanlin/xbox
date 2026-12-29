@@ -62,13 +62,20 @@ def xbl_get(path, key):
         raise RuntimeError('rate limited by xbl.io')
     return data
 
-def lookup_total(title_id, key):
+def lookup_total(title_id, key, name=''):
     """Count a game's achievements from OpenXBL. Returns 0 if unknown
     (Xbox 360 titles return nothing from this endpoint)."""
-    data  = xbl_get(f'achievements/title/{title_id}', key)
-    total = ((data.get('pagingInfo') or {}).get('totalRecords') or 0) if isinstance(data, dict) else 0
-    if not total and isinstance(data, dict):
-        total = len(data.get('achievements') or [])
+    data = xbl_get(f'achievements/title/{title_id}', key)
+    if not isinstance(data, dict):
+        return 0
+    body = data.get('content') if isinstance(data.get('content'), dict) else data
+    total = (body.get('pagingInfo') or {}).get('totalRecords') or 0
+    if not total:
+        total = len(body.get('achievements') or [])
+    if not total:
+        # Log only the response's field names, to see its shape in the Actions log.
+        print(f'[xbox] no count for {name}; fields: {sorted(data.keys())}'
+              + (f' / content: {sorted(body.keys())}' if body is not data else ''))
     return int(total or 0)
 
 def https(url):
@@ -127,7 +134,8 @@ def main():
         tad  = ta.get(name) or ta.get(name.replace('\u2019', "'")) or {}
         # No TrueAchievements count yet: fall back to OpenXBL's own count,
         # looked up once per game and saved in ach-totals.json.
-        if not tad.get('ta_total') and t.get('titleId'):
+        x360_only = set(t.get('devices') or []) == {'Xbox360'}   # this lookup never works for 360 games
+        if not tad.get('ta_total') and t.get('titleId') and not x360_only:
             tid  = str(t['titleId'])
             seen = totals.get(tid) or {}
             stale = True
@@ -139,7 +147,7 @@ def main():
             if (not seen.get('total')) and stale and lookups < MAX_LOOKUPS:
                 lookups += 1
                 try:
-                    seen = {'name': name, 'total': lookup_total(tid, key), 'checked': today.isoformat()}
+                    seen = {'name': name, 'total': lookup_total(tid, key, name), 'checked': today.isoformat()}
                 except Exception as e:
                     print(f'[xbox] count lookup failed for {name}: {e}', file=sys.stderr)
                     seen = {'name': name, 'total': 0, 'checked': today.isoformat()}
