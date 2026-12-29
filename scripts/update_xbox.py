@@ -20,6 +20,9 @@ from zoneinfo import ZoneInfo
 ROOT     = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT      = os.path.join(ROOT, 'xbox-data.json')
 TA_FILE  = os.path.join(ROOT, 'ta-data.json')
+TOTALS   = os.path.join(ROOT, 'ach-totals.json')   # achievement counts looked up once per game
+MAX_LOOKUPS = 5          # at most this many extra API calls per run
+RETRY_DAYS  = 30         # try again after this long if the count came back empty
 YEARS    = os.path.join(ROOT, 'years.json')
 LA       = ZoneInfo('America/Los_Angeles')
 
@@ -59,6 +62,15 @@ def xbl_get(path, key):
         raise RuntimeError('rate limited by xbl.io')
     return data
 
+def lookup_total(title_id, key):
+    """Count a game's achievements from OpenXBL. Returns 0 if unknown
+    (Xbox 360 titles return nothing from this endpoint)."""
+    data  = xbl_get(f'achievements/title/{title_id}', key)
+    total = ((data.get('pagingInfo') or {}).get('totalRecords') or 0) if isinstance(data, dict) else 0
+    if not total and isinstance(data, dict):
+        total = len(data.get('achievements') or [])
+    return int(total or 0)
+
 def https(url):
     return 'https://' + url[7:] if url and url.startswith('http://') else (url or '')
 
@@ -92,6 +104,9 @@ def main():
     ta    = load_json(TA_FILE, {})
     years = load_json(YEARS, {})
     old   = load_json(OUT, {})
+    totals = load_json(TOTALS, {})
+    lookups = 0
+    today = datetime.now(LA).date()
 
     users    = profile_raw.get('content', {}).get('profileUsers', [{}])
     settings = {s['id']: s['value'] for s in users[0].get('settings', [])} if users else {}
@@ -110,6 +125,27 @@ def main():
             continue
         gp   = t.get('gamePass') or {}
         tad  = ta.get(name) or ta.get(name.replace('\u2019', "'")) or {}
+        # No TrueAchievements count yet: fall back to OpenXBL's own count,
+        # looked up once per game and saved in ach-totals.json.
+        if not tad.get('ta_total') and t.get('titleId'):
+            tid  = str(t['titleId'])
+            seen = totals.get(tid) or {}
+            stale = True
+            if seen.get('checked'):
+                try:
+                    stale = (today - datetime.fromisoformat(seen['checked']).date()).days >= RETRY_DAYS
+                except ValueError:
+                    pass
+            if (not seen.get('total')) and stale and lookups < MAX_LOOKUPS:
+                lookups += 1
+                try:
+                    seen = {'name': name, 'total': lookup_total(tid, key), 'checked': today.isoformat()}
+                except Exception as e:
+                    print(f'[xbox] count lookup failed for {name}: {e}', file=sys.stderr)
+                    seen = {'name': name, 'total': 0, 'checked': today.isoformat()}
+                totals[tid] = seen
+            if seen.get('total'):
+                tad = {'ta_total': seen['total'], 'ta_earned': 0, 'ta_synced': None}
         games.append({
             'name':        name,
             'image':       https(t.get('displayImage', '')),
@@ -136,6 +172,10 @@ def main():
     }
     if not games:
         sys.exit('[xbox] no games returned; keeping the old file')
+
+    if lookups:
+        with open(TOTALS, 'w', encoding='utf-8') as f:
+            json.dump(totals, f, ensure_ascii=False, indent=1)
 
     same = {k: v for k, v in old.items() if k != 'generated'} == \
            {k: v for k, v in data.items() if k != 'generated'}
