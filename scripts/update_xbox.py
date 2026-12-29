@@ -13,7 +13,7 @@ Ported from read_xbox.py on the home dashboard. Differences:
 
 Two API calls per run (account + player/titleHistory), same as before.
 """
-import json, os, sys, urllib.request
+import json, os, sys, urllib.error, urllib.request
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -50,16 +50,24 @@ def load_json(path, default):
     except (OSError, ValueError):
         return default
 
+class RateLimited(Exception):
+    """OpenXBL said to slow down. Not an error worth an email: the next run tries again."""
+
 def xbl_get(path, key):
     req = urllib.request.Request(f'https://xbl.io/api/v2/{path}', headers={
         'X-Authorization': key,
         'Accept-Language': 'en-US',
         'User-Agent':      'xbox-page/1.0',
     })
-    with urllib.request.urlopen(req, timeout=20) as r:
-        data = json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            raise RateLimited(e.headers.get('Retry-After', 300))
+        raise
     if isinstance(data, dict) and data.get('code') == 429:
-        raise RuntimeError('rate limited by xbl.io')
+        raise RateLimited((data.get('content') or {}).get('periodInSeconds', 300) if isinstance(data.get('content'), dict) else 300)
     return data
 
 def lookup_total(title_id, key, name=''):
@@ -105,6 +113,9 @@ def main():
     try:
         profile_raw = xbl_get('account', key)
         titles_raw  = xbl_get('player/titleHistory', key)
+    except RateLimited as e:
+        print(f'[xbox] OpenXBL rate limit ({e}s window); keeping the current data, next run tries again')
+        return
     except Exception as e:
         sys.exit(f'[xbox] fetch error: {e}')
 
@@ -148,6 +159,9 @@ def main():
                 lookups += 1
                 try:
                     seen = {'name': name, 'total': lookup_total(tid, key, name), 'checked': today.isoformat()}
+                except RateLimited:
+                    lookups = MAX_LOOKUPS          # stop looking up this run; try again next time
+                    seen = totals.get(tid) or {}
                 except Exception as e:
                     print(f'[xbox] count lookup failed for {name}: {e}', file=sys.stderr)
                     seen = {'name': name, 'total': 0, 'checked': today.isoformat()}
