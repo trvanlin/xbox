@@ -6,7 +6,7 @@
   {
    "name": "Grand Theft Auto VI",
    "image": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
-   "last_played": "6d ago",
+   "last_played": "Today",
    "gs_earned": 685,
    "gs_total": 1000,
    "xbl_pct": 68,
@@ -413,7 +413,7 @@
   {
    "name": "Railway Empire 2 (Win)",
    "image": "https://store-images.s-microsoft.com/image/apps.54150.13610293587031075.4319bce8-f7c6-46bf-b7ce-9d1a7dc9dcf6.e4ac83ac-7867-4c0e-aee0-c567ef4dcc27",
-   "last_played": "40mo ago",
+   "last_played": "41mo ago",
    "gs_earned": 120,
    "gs_total": 1710,
    "xbl_pct": 7,
@@ -477,7 +477,7 @@
    "ta_total": 23,
    "ta_earned": 1,
    "ta_synced": "2026-12-29",
-   "game_pass": true,
+   "game_pass": false,
    "year": 2020
   },
   {
@@ -623,7 +623,7 @@
   {
    "name": "Halo Infinite",
    "image": "https://store-images.s-microsoft.com/image/apps.52504.14330850369313893.a687698c-b891-44f6-9576-fe28978ce915.95e011f8-5d23-40a4-abde-4ae00a4bb6f7",
-   "last_played": "58mo ago",
+   "last_played": "59mo ago",
    "gs_earned": 85,
    "gs_total": 2020,
    "xbl_pct": 4,
@@ -665,7 +665,7 @@
   {
    "name": "Exo One",
    "image": "https://store-images.s-microsoft.com/image/apps.8995.13681719632931019.3fadfa10-4988-4e93-8972-339883dea36a.c9fad8d9-ff5b-4d8a-bbfe-dce0089e073a",
-   "last_played": "60mo ago",
+   "last_played": "61mo ago",
    "gs_earned": 45,
    "gs_total": 1000,
    "xbl_pct": 4,
@@ -693,7 +693,7 @@
   {
    "name": "Rush: A DisneyPixar Adventure",
    "image": "https://store-images.s-microsoft.com/image/apps.10167.14538559069860396.2cc880bb-81f8-49bf-9cfa-97964216a1e9.e0bd43c0-56af-48f3-95d2-4434a59f95b4",
-   "last_played": "61mo ago",
+   "last_played": "62mo ago",
    "gs_earned": 970,
    "gs_total": 1000,
    "xbl_pct": 97,
@@ -1337,7 +1337,7 @@
   {
    "name": "RISK",
    "image": "https://store-images.s-microsoft.com/image/apps.46785.65432541401083810.79f965fe-c19e-41ad-92d5-4519092d1bd0.42570ec8-aa28-4a14-97d8-d0ad13c43a9f",
-   "last_played": "126mo ago",
+   "last_played": "127mo ago",
    "gs_earned": 225,
    "gs_total": 1000,
    "xbl_pct": 22,
@@ -1853,5 +1853,5 @@
    "year": 2009
   }
  ],
- "generated": "8:22 AM, Dec 31"
+ "generated": "12:51 PM, Jan 1"
 }
